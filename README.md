@@ -52,3 +52,6 @@ An end-to-end retail business analytics project focused on analysing sales, prof
 - Data Visualization
 - Business Strategy
 - Analytical Thinking
+  
+## Dashboard Preview
+![Executive Dashboard](dashboard-preview.png)
